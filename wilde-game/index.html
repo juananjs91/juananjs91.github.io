@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>WILDE GAME Casino · Tragaperras, ruleta y blackjack con fichas virtuales</title>
+<meta name="description" content="WILDE GAME Casino: más de 30 tragaperras, ruleta europea y blackjack con fichas virtuales. Sin dinero real. Solo para mayores de 18 años.">
+<link rel="icon" href="img/icono.png">
+<meta property="og:title" content="WILDE GAME Casino">
+<meta property="og:description" content="Lujos, diversión: el cielo es el límite. Tragaperras, ruleta y blackjack con fichas virtuales.">
+<meta property="og:image" content="https://juananjs91.github.io/wilde-game/img/fondo.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;900&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--oro:#e7b94a;--oro2:#ffe08a;--fondo:#0b0806;--txt:#f4ecdc;--mut:#b8a888}
+*{box-sizing:border-box}
+body{margin:0;background:var(--fondo);color:var(--txt);font-family:Inter,system-ui,sans-serif;line-height:1.6}
+a{color:var(--oro2)}
+.hero{position:relative;min-height:min(88vh,760px);display:flex;align-items:center;justify-content:center;text-align:center;padding:60px 20px;
+ background:linear-gradient(180deg,rgba(11,8,6,.15),rgba(11,8,6,.55) 60%,var(--fondo)),url(img/fondo.webp) center/cover}
+.hero img.logo{width:120px;height:120px;border-radius:28px;box-shadow:0 0 60px rgba(231,185,74,.45)}
+h1{font-family:Cinzel,serif;font-weight:900;font-size:clamp(2.3rem,8vw,4.6rem);margin:.3em 0 0;letter-spacing:.04em;
+ background:linear-gradient(180deg,var(--oro2),var(--oro) 55%,#9c6b12);-webkit-background-clip:text;background-clip:text;color:transparent}
+.sub{font-family:Cinzel,serif;letter-spacing:.5em;color:var(--mut);margin:0 0 1.2em}
+.lema{font-size:clamp(1.1rem,3.6vw,1.5rem);margin:0 0 1.6em}
+.btn{display:inline-block;padding:14px 28px;border-radius:999px;font-weight:600;text-decoration:none;color:#1a1206;
+ background:linear-gradient(180deg,var(--oro2),var(--oro));box-shadow:0 6px 30px rgba(231,185,74,.35)}
+.btn.off{opacity:.85;cursor:default}
+.chips{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:22px;color:var(--mut);font-size:.9rem}
+.chips span{border:1px solid rgba(231,185,74,.35);border-radius:999px;padding:4px 12px}
+section{max-width:1080px;margin:0 auto;padding:56px 20px}
+h2{font-family:Cinzel,serif;color:var(--oro);font-size:1.7rem;text-align:center;margin:0 0 28px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}
+.card{background:linear-gradient(180deg,#1a130b,#100c08);border:1px solid rgba(231,185,74,.25);border-radius:18px;padding:22px}
+.card b{display:block;color:var(--oro2);font-size:1.05rem;margin-bottom:6px}
+.card p{margin:0;color:var(--mut)}
+.shots{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px}
+.shots img{height:min(70vh,560px);aspect-ratio:9/16;object-fit:cover;border-radius:20px;border:1px solid rgba(231,185,74,.3);scroll-snap-align:center;flex:none}
+.aviso{max-width:760px;margin:0 auto;text-align:center;color:var(--mut);font-size:.95rem}
+.aviso strong{color:var(--txt)}
+footer{border-top:1px solid rgba(231,185,74,.2);padding:28px 20px 40px;text-align:center;color:var(--mut);font-size:.9rem}
+footer a{margin:0 10px}
+</style>
+</head>
+<body>
+<header class="hero">
+ <div>
+  <img class="logo" src="img/icono.png" alt="Logo de WILDE GAME Casino">
+  <h1>WILDE GAME</h1>
+  <p class="sub">CASINO</p>
+  <p class="lema">Lujos, diversión: el cielo es el límite.</p>
+  <span class="btn off">Muy pronto en Google Play</span>
+  <div class="chips"><span>Más de 30 tragaperras</span><span>Ruleta europea</span><span>Blackjack</span><span>Fichas virtuales</span><span>+18</span></div>
+ </div>
+</header>
+
+<section>
+ <h2>Así se juega</h2>
+ <div class="shots">
+  <img src="img/1-inicio.webp" alt="Pantalla de inicio" loading="lazy">
+  <img src="img/2-vicefara.webp" alt="Tragaperras ViceFara" loading="lazy">
+  <img src="img/3-dioses.webp" alt="Ruleta de los Dioses" loading="lazy">
+  <img src="img/4-pescador.webp" alt="Pesca de Oro" loading="lazy">
+  <img src="img/5-ruleta.webp" alt="Ruleta europea" loading="lazy">
+  <img src="img/6-blackjack.webp" alt="Blackjack" loading="lazy">
+ </div>
+</section>
+
+<section>
+ <h2>Qué te espera</h2>
+ <div class="grid">
+  <div class="card"><b>🎰 Tragaperras temáticas</b><p>ViceFara, dioses del Olimpo, pesca, Egipto, el Oeste, piratas, el espacio y muchas más, cada una con su bono.</p></div>
+  <div class="card"><b>🎡 Mesas clásicas</b><p>Ruleta europea y blackjack con las reglas de siempre.</p></div>
+  <div class="card"><b>🏆 Niveles y torneos</b><p>Sube de nivel, desbloquea máquinas, completa misiones diarias y compite en el torneo semanal.</p></div>
+  <div class="card"><b>🎁 Fichas gratis</b><p>Bono diario, regalo cada pocas horas, hucha y rachas para seguir jugando sin pagar.</p></div>
+ </div>
+</section>
+
+<section class="aviso">
+ <p><strong>Solo para mayores de 18 años.</strong> WILDE GAME es un casino social de entretenimiento: se juega con fichas virtuales que no tienen valor real, no se pueden cambiar por dinero ni por premios, y no se ofrecen apuestas con dinero real. Ganar en un casino social no significa que vayas a ganar en un juego con dinero real.</p>
+ <p>Si sientes que el juego deja de ser diversión, pide ayuda en <a href="https://www.jugarbien.es" rel="noopener">jugarbien.es</a>.</p>
+</section>
+
+<footer>
+ <a href="privacidad.html">Política de privacidad</a>
+ <a href="borrar-cuenta.html">Borrar mi cuenta</a>
+ <a href="mailto:wildegamecasino@gmail.com">Contacto</a>
+ <p>© 2026 WILDE GAME Casino · EMPIREAPPS91</p>
+</footer>
+</body>
+</html>
